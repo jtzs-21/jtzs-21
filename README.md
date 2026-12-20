@@ -109,7 +109,7 @@
 ### <font size="6">嵌入式知识 RAG 助手：手册问答并标注 PDF 页码溯源。</font>
 
 - <font size="6"><big>技术：BM25 + 向量双路召回、RRF 融合、Rerank 重排、Milvus 向量检索；STM32F103C8T6 CAN 寄存器查询、位时序计算、收帧诊断</big></font>
-- <font size="6"><big>亮点：Top-5 命中率 <b>90%</b></big></font>
+- <font size="6"><big>亮点：42 道评测题 Top-5 文档命中 <b>100.0%</b>、章节/字面证据命中 <b>95.2%</b></big></font>
 
 ---
 
