@@ -36,17 +36,13 @@
 
 ## 🛠️ 技术栈
 
-### <font size="6"><b>💻 语言</b></font>
-
-### <font size="6">Python 是主力语言，JavaScript 和 SQL 在项目里配合使用。</font>
+## <font size="7"><b>💻 语言</b></font>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
-### <font size="6"><b>⚙️ 后端</b></font>
-
-### <font size="6">用 FastAPI 搭 REST API，SSE 做流式输出，Redis 和 SQLite 做缓存与存储。</font>
+## <font size="7"><b>⚙️ 后端</b></font>
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-7AA2F7?style=for-the-badge)
@@ -54,9 +50,7 @@
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### <font size="6"><b>🤖 AI / Agent</b></font>
-
-### <font size="6">LangChain 做应用层编排，LangGraph 用 Supervisor + 专家子图做多 Agent 编排与 Checkpoint 状态管理，MCP、Dify 拓展工具与工作流，Mem0 做长期记忆。</font>
+## <font size="7"><b>🤖 AI · Agent</b></font>
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
@@ -64,9 +58,7 @@
 ![Dify](https://img.shields.io/badge/Dify-0033FF?style=for-the-badge)
 ![Mem0 长期记忆](https://img.shields.io/badge/Mem0-%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86-7AA2F7?style=for-the-badge)
 
-### <font size="6"><b>🔍 RAG / 检索</b></font>
-
-### <font size="6">向量检索与 BM25 双路召回，RRF 融合后用 Rerank 重排，Milvus 做向量数据库，文档分块时保留溯源信息。</font>
+## <font size="7"><b>🔍 RAG · 检索</b></font>
 
 ![向量检索](https://img.shields.io/badge/%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2-6C3483?style=for-the-badge)
 ![BM25](https://img.shields.io/badge/BM25-6C3483?style=for-the-badge)
@@ -76,15 +68,11 @@
 ![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge)
 ![文档分块与溯源](https://img.shields.io/badge/%E6%96%87%E6%A1%A3%E5%88%86%E5%9D%97%E4%B8%8E%E6%BA%AF%E6%BA%90-6C3483?style=for-the-badge)
 
-### <font size="6"><b>🎨 前端</b></font>
-
-### <font size="6">用 Vue 3 做项目的前端界面。</font>
+## <font size="7"><b>🎨 前端</b></font>
 
 ![Vue 3](https://img.shields.io/badge/Vue%203-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 
-### <font size="6"><b>🧰 工具</b></font>
-
-### <font size="6">Git、GitHub 管理代码，Claude Code、Codex 辅助开发，快速验证想法。</font>
+## <font size="7"><b>🧰 工具</b></font>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
