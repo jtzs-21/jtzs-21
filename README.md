@@ -28,9 +28,9 @@
 
 </div>
 
-- <font size="5">📞 电话：18466594554</font>
-- <font size="5">📧 邮箱：[2940328139@qq.com](mailto:2940328139@qq.com)</font>
-- <font size="5">🏫 学校：广东培正学院</font>
+- <font size="6"><big>📞 电话：18466594554</big></font>
+- <font size="6"><big>📧 邮箱：[2940328139@qq.com](mailto:2940328139@qq.com)</big></font>
+- <font size="6"><big>🏫 学校：广东培正学院</big></font>
 
 ---
 
@@ -38,7 +38,7 @@
 
 ### <font size="6"><b>💻 语言</b></font>
 
-<font size="5">Python 是主力语言，JavaScript 和 SQL 在项目里配合使用。</font>
+### <font size="6">Python 是主力语言，JavaScript 和 SQL 在项目里配合使用。</font>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -46,7 +46,7 @@
 
 ### <font size="6"><b>⚙️ 后端</b></font>
 
-<font size="5">用 FastAPI 搭 REST API，SSE 做流式输出，Redis 和 SQLite 做缓存与存储。</font>
+### <font size="6">用 FastAPI 搭 REST API，SSE 做流式输出，Redis 和 SQLite 做缓存与存储。</font>
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-7AA2F7?style=for-the-badge)
@@ -56,7 +56,7 @@
 
 ### <font size="6"><b>🤖 AI / Agent</b></font>
 
-<font size="5">LangChain 做应用层编排，LangGraph 用 Supervisor + 专家子图做多 Agent 编排与 Checkpoint 状态管理，MCP、Dify 拓展工具与工作流，Mem0 做长期记忆。</font>
+### <font size="6">LangChain 做应用层编排，LangGraph 用 Supervisor + 专家子图做多 Agent 编排与 Checkpoint 状态管理，MCP、Dify 拓展工具与工作流，Mem0 做长期记忆。</font>
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
@@ -66,7 +66,7 @@
 
 ### <font size="6"><b>🔍 RAG / 检索</b></font>
 
-<font size="5">向量检索与 BM25 双路召回，RRF 融合后用 Rerank 重排，Milvus 做向量数据库，文档分块时保留溯源信息。</font>
+### <font size="6">向量检索与 BM25 双路召回，RRF 融合后用 Rerank 重排，Milvus 做向量数据库，文档分块时保留溯源信息。</font>
 
 ![向量检索](https://img.shields.io/badge/%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2-6C3483?style=for-the-badge)
 ![BM25](https://img.shields.io/badge/BM25-6C3483?style=for-the-badge)
@@ -78,13 +78,13 @@
 
 ### <font size="6"><b>🎨 前端</b></font>
 
-<font size="5">用 Vue 3 做项目的前端界面。</font>
+### <font size="6">用 Vue 3 做项目的前端界面。</font>
 
 ![Vue 3](https://img.shields.io/badge/Vue%203-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 
 ### <font size="6"><b>🧰 工具</b></font>
 
-<font size="5">Git、GitHub 管理代码，Claude Code、Codex 辅助开发，快速验证想法。</font>
+### <font size="6">Git、GitHub 管理代码，Claude Code、Codex 辅助开发，快速验证想法。</font>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -111,23 +111,23 @@
 
 ### <font size="6"><b><a href="https://github.com/jtzs-21/StarForge">🔭 StarForge</a></b></font>
 
-<font size="5">面向中文读者的天文与航天研究助手，多专家协作回答天文航天问题。</font>
+### <font size="6">面向中文读者的天文与航天研究助手，多专家协作回答天文航天问题。</font>
 
-- <font size="5">技术：LangGraph Supervisor + 专家子图；NASA APOD / NEO 与 CelesTrak 数据；Skyfield 天文计算；Redis Checkpoint；Mem0 长期记忆；FastAPI SSE 流式输出</font>
-- <font size="5">亮点：首 token 延迟 6.71s → <b>3.53s</b></font>
+- <font size="6"><big>技术：LangGraph Supervisor + 专家子图；NASA APOD / NEO 与 CelesTrak 数据；Skyfield 天文计算；Redis Checkpoint；Mem0 长期记忆；FastAPI SSE 流式输出</big></font>
+- <font size="6"><big>亮点：首 token 延迟 6.71s → <b>3.53s</b></big></font>
 
 ### <font size="6"><b><a href="https://github.com/jtzs-21/Embkb">📚 Embkb</a></b></font>
 
-<font size="5">嵌入式知识 RAG 助手：手册问答并标注 PDF 页码溯源。</font>
+### <font size="6">嵌入式知识 RAG 助手：手册问答并标注 PDF 页码溯源。</font>
 
-- <font size="5">技术：BM25 + 向量双路召回、RRF 融合、Rerank 重排、Milvus 向量检索；STM32F103C8T6 CAN 寄存器查询、位时序计算、收帧诊断</font>
-- <font size="5">亮点：Top-5 命中率 <b>90%</b></font>
+- <font size="6"><big>技术：BM25 + 向量双路召回、RRF 融合、Rerank 重排、Milvus 向量检索；STM32F103C8T6 CAN 寄存器查询、位时序计算、收帧诊断</big></font>
+- <font size="6"><big>亮点：Top-5 命中率 <b>90%</b></big></font>
 
 ---
 
 <div align="center">
 
-<p><font size="5">喜欢天文航天，也喜欢把想法做成能跑的东西。欢迎来看看我的项目，交流想法。</font></p>
+### <font size="6">喜欢天文航天，也喜欢把想法做成能跑的东西。欢迎来看看我的项目，交流想法。</font>
 
 </div>
 
