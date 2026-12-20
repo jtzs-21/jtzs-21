@@ -93,6 +93,20 @@
 
 ---
 
+## 🐍 贡献贪吃蛇
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jtzs-21/jtzs-21/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jtzs-21/jtzs-21/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="贪吃蛇贡献图" src="https://raw.githubusercontent.com/jtzs-21/jtzs-21/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+---
+
 ## 🚀 代表项目
 
 | <font size="4">项目</font> | <font size="4">做什么</font> | <font size="4">技术与亮点</font> |
